@@ -46,4 +46,3 @@ test.describe("Header Navigation", () => {
 //I noticed that when I was running the tests, I would sometimes see a blank screen after clicking on the header menu links. If further time allowed, I would investigate this and add appropriate waits and assertions to ensure that the page is displayed correctly.
 //I would also add tests to verify that the pages are laoded correctly on different browsers and devices
 
-
